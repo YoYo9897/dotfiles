@@ -1,0 +1,21 @@
+[general]
+bars = 32
+framerate = 30
+lower_cutoff_freq = 50
+upper_cutoff_freq = 10000
+
+[smoothing]
+integral = 0
+monstercat = 0
+waves = 0
+
+[color]
+foreground = "#ffffff"
+background = "black"
+gradient = 0
+
+[input]
+method = pulse
+source = auto
+autosens = 1
+

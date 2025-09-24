@@ -1,0 +1,53 @@
+* {
+    bg-col:         #1A1A1A;    // Основной фон
+    bg-col-light:   #2A2A2A;    // Светлее для элементов
+    border-col:     #2E2E2E;    // Рамка
+    selected-col:   #3A3A3A;    // Выделение
+    blue:           #5A5A5A;    // Условный "акцент", не синий
+    fg-col:         #C8C8C8;    // Основной текст
+    fg-col2:        #E0E0E0;    // Текст при выделении
+    grey:           #888888;    // Третичный цвет
+    width:          600;
+}
+
+window {
+    background-color: @bg-col;
+    border: 2px;
+    border-color: @border-col;
+    padding: 5px;
+}
+
+inputbar {
+    background-color: @bg-col-light;
+    text-color: @fg-col;
+    padding: 5px;
+}
+
+listview {
+    background-color: @bg-col;
+    lines: 10;
+    columns: 1;
+    spacing: 2px;
+}
+
+element {
+    background-color: @bg-col;
+    text-color: @fg-col;
+    padding: 2px;
+}
+
+element selected {
+    background-color: @selected-col;
+    text-color: @fg-col2;
+}
+
+entry {
+    background-color: @bg-col-light;
+    text-color: @fg-col;
+}
+
+textbox {
+    background-color: @bg-col;
+    text-color: @fg-col;
+}
+
